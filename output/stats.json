@@ -1,9 +1,9 @@
 {
   "username": "nithin1024",
   "is_mock": false,
-  "total_contributions": 282,
+  "total_contributions": 288,
   "active_days": 120,
-  "total_days": 371,
+  "total_days": 365,
   "avg_per_active_day": 2.4,
   "most_active_day": {
     "date": "2026-11-14",
@@ -11,17 +11,17 @@
   },
   "most_active_month": {
     "month": "2026-11",
-    "count": 105
+    "count": 111
   },
-  "current_streak": 76,
+  "current_streak": 0,
   "longest_streak": 76,
   "level": {
     "level": 7,
     "title": "Constellation Architect",
-    "total_xp": 4690,
+    "total_xp": 4750,
     "current_level_xp": 3600,
     "next_level_xp": 4900,
-    "progress_percent": 83.8
+    "progress_percent": 88.5
   },
   "achievements": [
     {
@@ -76,7 +76,7 @@
       "icon": "\ud83c\udf1f",
       "category": "total",
       "unlocked": false,
-      "progress_text": "282/500"
+      "progress_text": "288/500"
     },
     {
       "id": "contributions_1000",
@@ -85,7 +85,7 @@
       "icon": "\u2728",
       "category": "total",
       "unlocked": false,
-      "progress_text": "282/1000"
+      "progress_text": "288/1000"
     },
     {
       "id": "active_days_100",
@@ -125,10 +125,10 @@
     }
   ],
   "intensity_distribution": {
-    "0": 251,
-    "1": 96,
+    "0": 245,
+    "1": 95,
     "2": 10,
-    "3": 10,
+    "3": 11,
     "4": 3,
     "5": 1
   },
@@ -145,6 +145,6 @@
     "2026-08": 53,
     "2026-09": 41,
     "2026-10": 40,
-    "2026-11": 105
+    "2026-11": 111
   }
 }
